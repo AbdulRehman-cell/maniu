@@ -1,0 +1,27 @@
+# Version control
+.git
+.gitignore
+.github
+
+# Docs
+DEPLOY.md
+README.md
+*.md
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+
+# Compose overrides not needed inside image
+docker-compose*.yml
+
+# Node artifacts (not used, but excluded defensively)
+node_modules
+npm-debug.log

@@ -1,0 +1,16 @@
+# Render Blueprint — Infrastructure as Code for this static site.
+# Docs: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: static-site
+    runtime: docker
+    plan: starter
+    region: oregon
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    autoDeploy: true
+    healthCheckPath: /healthz
+    envVars:
+      - key: TZ
+        value: UTC
+    branch: main
